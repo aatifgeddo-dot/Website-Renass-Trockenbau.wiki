@@ -8,4 +8,15 @@ Willkommen im offiziellen Wiki des projekts **Renass Trockenbau**
 * **Abgehägte Decken:** Fachgerechte Montage von abgehängten Decken und modernen Dekordecken.
 * **Trockenbauwände & Trennwände:** Professionelle Erstellung von Trockenbauwänden und Raumteilern.
 * **Gipskarton- & Spachtelarbeiten:** Hochwertige Ausführungen von Gipskartonarbeiten inklusive Oberflächenspachtelung.
-* **Malerarbeiten:** Professionelle Maler-, Streich- und Lackierarbeiten für Innwneräume.                                                               
+* **Malerarbeiten:** Professionelle Maler-, Streich- und Lackierarbeiten für Innwneräume.
+
+<section class="service">
+ <h2>Unsere Leistungen</h2">
+
+ <ul>
+ <li>Abgehängte Decken</li>
+ <li>Trockenbauwände</li>
+ <li>Malerarbeiten</li>
+</ul>
+</section>
+                                                               
