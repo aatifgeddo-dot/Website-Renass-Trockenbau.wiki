@@ -32,7 +32,7 @@ Willkommen im offiziellen Wiki des projekts **Renass Trockenbau**
  <div class="logo-container">
  <img src="logo.png" alt="Firmenlogo" class="site-logo">
 </div>
-<nav class="main-navigtion">
+<nav class="main-navigation">
 <ul>
  <li><a href="#home">home</a></li>
  <li><a href"#about">Ueber uns</a></li>
@@ -44,5 +44,5 @@ Willkommen im offiziellen Wiki des projekts **Renass Trockenbau**
 <header>
 
 </body>
-</HTML>
+</html>
                                                                
