@@ -19,21 +19,21 @@ Willkommen im offiziellen Wiki des projekts **Renass Trockenbau**
 </ul>
 </section>
 <!DOCTYPE html>
-<html long="de">
+<html lang="de">
 <head>
  <meta charset="UTF-8">
- <meta name="viewpor" content="width=device-wisth, initial-scale=1.0">
- <title>Maler & Trockenbau</title>
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Maler &amp; Trockenbau</title>
  <link rel="stylesheet" href="style.css">
-<head>
+</head>
 <body>
 <header class="site-header">
  <div class="header-container">
  <div class="logo-container">
  <img src="logo.png" alt="Firmenlogo" class="site-logo">
 </div>
-<nav class="main-navigation">
-<ul>
+</nav class="main-navigation">
+</ul>
  <li><a href="#home">home</a></li>
  <li><a href"#about">Ueber uns</a></li>
  <li><a href="#services">Leistungen</a></li>
@@ -41,7 +41,7 @@ Willkommen im offiziellen Wiki des projekts **Renass Trockenbau**
 </ul>
 </nav>
 </div>
-<header>
+</header>
 
 </body>
 </html>
