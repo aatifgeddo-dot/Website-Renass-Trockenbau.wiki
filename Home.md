@@ -25,13 +25,7 @@ v<!DOCTYPE html>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Trockenbau & Innenausbau</title>
-
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
+    
 
       
 
