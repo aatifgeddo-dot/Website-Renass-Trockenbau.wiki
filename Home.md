@@ -13,6 +13,10 @@ Willkommen im offiziellen Wiki des projekts **Renass Trockenbau**
 <section class="service">
  <h2>Unsere Leistungen</h2">
  <ul>
+ <li>Malerarbeiten</li>
+ <li>Lackirarbeiten</li>
+</ul>
+</section>
  <li><strong>Malerarbeiten:</strong> Profssionelle Innenarbeiten und Lackierungen.</li>
  <li><strong>Abgehängte Decken:</strong> Moderner Schall- undWärmeschutz.</li>
  <li><strong>Trockenbauwände:</strong> Schnelle und flexible Raumaufteilung.</li>
