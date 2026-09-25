@@ -19,5 +19,5 @@ Willkommen im offiziellen Wiki des projekts **Renass Trockenbau**
 </ul>
 </section>
  <li><strong>Malerarbeiten:</strong> Profssionelle Innenarbeiten und Lackierungen.</li>
- <li><strong>Abgehängte Decken:</strong> Moderner Schall- undWärmeschutz.</li>
+ <li><strong>Abgehängte Decken:</strong> Moderner Schall- und Wärmeschutz.</li>
  <li><strong>Trockenbauwände:</strong> Schnelle und flexible Raumaufteilung.</li>
