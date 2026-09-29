@@ -19,7 +19,7 @@ Willkommen im Offiziellen Wiki des projekts **Renass Trockenbau**
  <ul>
  <li><strong>Malerarbeiten:</strong> Professionelle innenarbeiten und Lackierungen.</li>
  <li><strong>Abgehängte Decken:</strong>Moderner Schall- und Wäarmeschutz.</li>
- <li><strong>Trockenbauwände:<strong>schnelle und  flexible Raumaufteilung.</LI>
+ <li><strong>Trockenbauwände:<strong> Schnelle und  flexible Raumaufteilung.</LI>
 </ul>
 </section>
- <li><strong>Gipskarton- & Spachtelarbeiten:</strong> Hochwertige Ausführungen von Gipskartonarbeiten inklusive Oberflaächenspachtelung.</li>
+ <li><strong>Gipskarton- & Spachtelarbeiten:</strong> Hochwertige Ausführungen von Gipskartonarbeiten inklusive Oberflächenspachtelung.</li>
