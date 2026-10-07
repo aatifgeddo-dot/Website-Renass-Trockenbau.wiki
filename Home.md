@@ -3,6 +3,24 @@
  <li><strong>Trockenbauwände:<strong> Schnelle und  flexible Raumaufteilung.</LI>
 </ul>
 </section>
+# Kontakt
+
+**RENASS TROCKENBAU**
+
+📍 [Kiefernpfad 9 ](https://www.google.com/maps/search/Kiefernpfad+9%C2%A0%C2%A0+%F0%9F%93%8D+30657+Hannover,+Deutschland?entry=gmail&source=g) 
+📍[ 30657 Hannover, Deutschland](https://www.google.com/maps/search/Kiefernpfad+9%C2%A0%C2%A0+%F0%9F%93%8D+30657+Hannover,+Deutschland?entry=gmail&source=g)
+
+📞 Telefon: 0176 306 99702
+
+✉️ E-Mail: [aatifgeddo@gmail.com](mailto:aatifgeddo@gmail.com)
+
+---
+
+### Ihr Projekt – unsere Arbeit
+
+Sie planen einen Umbau, eine Renovierung oder einen neuen Innenausbau?
+
+**Kontaktieren Sie RENASS TROCKENBAU für weitere Informationen und ein persönliches Angebot.**
  <li><strong>Gipskarton- & Spachtelarbeiten:</strong> Hochwertige Ausführungen von Gipskartonarbeiten 
 # RENASS TROCKENBAU
 
@@ -36,23 +54,4 @@
 - Individuelle Lösungen
 - Professioneller Innenausbau
 - Persönliche Beratung
-
-## Kontakt
-
-**RENASS TROCKENBAU**
-
-📍 [Kiefernpfad 9 ](https://www.google.com/maps/search/Kiefernpfad+9%C2%A0%C2%A0+**30657+Hannover,+Deutschland?entry=gmail&source=g) 
-[**30657 Hannover, Deutschland](https://www.google.com/maps/search/Kiefernpfad+9%C2%A0%C2%A0+**30657+Hannover,+Deutschland?entry=gmail&source=g)**
-
-📞 **Telefon:** [0176 306 99702](tel:[+4917630699702](tel:+49%20176%2030699702))
-
-✉️ **E-Mail:** [[aatifgeddo@gmail.com](mailto:aatifgeddo@gmail.com)](mailto:[aatifgeddo@gmail.com](mailto:aatifgeddo@gmail.com))
-
----
-
-### Ihr Projekt – unsere Arbeit
-
-Sie planen einen Umbau, eine Renovierung oder einen neuen Innenausbau?
-
-**Kontaktieren Sie RENASS TROCKENBAU für weitere Informationen und ein persönliches Angebot.**
 
