@@ -1,5 +1,4 @@
-<div align="center">
-[RENASS TROCKENBAU Logo](httpa://github.com)
+
 </div>
  <li><strong>Trockenbauwände:<strong> Schnelle und  flexible Raumaufteilung.</LI>
 </ul>
@@ -76,4 +75,5 @@ Sie planen einen Umbau, eine Renovierung oder einen neuen Innenausbau?
 - Professioneller Innenausbau
 - Persönliche Beratung
 
+<img width="1254" height="1254" alt="IMG_0705" src="https://github.com/user-attachments/assets/31ae709b-0433-42e5-9949-d2ed9c2a8889" />
 
