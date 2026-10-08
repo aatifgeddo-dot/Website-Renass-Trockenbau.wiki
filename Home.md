@@ -1,6 +1,6 @@
-
-<img width="1254" height="1254" alt="IMG_0704" src="https://github.com/user-attachments/assets/fe0c7b62-ccd1-46fa-ae58-449c04c87c87" />
-
+div align="center">
+<img src="https://githubusercontent.com/" width="300" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);" alt="RENASS TROCKENBAU Logo">
+</div>
  <li><strong>Trockenbauwände:<strong> Schnelle und  flexible Raumaufteilung.</LI>
 </ul>
 </section>
