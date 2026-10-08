@@ -1,5 +1,4 @@
 
-<img width="1254" height="1254" alt="IMG_0704" src="https://github.com/user-attachments/assets/d0c76b7f-9548-43ab-8f00-f760b617d6d">
 
 </div>
  <li><strong>Trockenbauwände:<strong> Schnelle und  flexible Raumaufteilung.</LI>
@@ -94,6 +93,7 @@ Hier auf GitHub lerne ich das Programmieren und verwalte meine Projekte. Mein Zi
 
 ## 🇬🇧 English
 Hello! I am a **web development beginner** and a **professional drywaller**.
+<img width="1536" height="1024" alt="IMG_0707" src="https://github.com/user-attachments/assets/6625c123-1523-41ef-a2a9-4287428760f1" />
 
 Here on GitHub, I am learning to code and managing my personal projects. My goal is to combine my hands-on experience in drywalling with modern web technologies to create innovative solutions for the construction industry. I am open to networking with other developers, potential co-founders, or companies!
 
