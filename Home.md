@@ -1,4 +1,6 @@
-a75ecf0f9830d274a9e30ad6ab88d1b3db4d9160
+
+<img width="1536" height="1024" alt="IMG_0707" src="https://github.com/user-attachments/assets/757c8997-8d4b-4bb6-8977-341e3f3f5404" />
+
 </div>
  <li><strong>Trockenbauwände:<strong> Schnelle und  flexible Raumaufteilung.</LI>
 </ul>
