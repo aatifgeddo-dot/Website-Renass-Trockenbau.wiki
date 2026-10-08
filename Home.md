@@ -1,5 +1,5 @@
 
-<img width="1254" height="1254" alt="IMG_0704" src="https://github.com/user-attachments/assets/6bd0aceb-d689-488e-8daa-52afac888fd7" />
+<img width="1254" height="1254" alt="IMG_0704" src="https://github.com/user-attachments/assets/d0c76b7f-9548-43ab-8f00-f760b617d6d">
 
 </div>
  <li><strong>Trockenbauwände:<strong> Schnelle und  flexible Raumaufteilung.</LI>
