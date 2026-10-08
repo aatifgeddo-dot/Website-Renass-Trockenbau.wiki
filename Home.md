@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://githubusercontent.com/" width="300" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);" alt="RENASS TROCKENBAU Logo">
+<img alt="IMG_0704" src="https://github.com" style="width: 100%; max-width:320px; heigh:auto; norder-radius: 12px; box-shadow: 0 4px 15px egba(0,0,0,0.1);"/>
 </div>
  <li><strong>Trockenbauwände:<strong> Schnelle und  flexible Raumaufteilung.</LI>
 </ul>
