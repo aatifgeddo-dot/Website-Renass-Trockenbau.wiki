@@ -7,9 +7,8 @@
 # 📍 Kontakt / Contact
 
 * **📌 Adresse / Address:** [Kiefernpfad 9, 30657 Hannover, Deutschland](https://google.com/)
-* **📱 Telefon / Phone:** [[+49 176 30699702](tel:+49%20176%2030699702)](tel:[+4917630699702](tel:+4917630699702)) (oder `017630699702`)
-* **📧 E-Mail:** [aatifgeddo@gmail.com](aatifgeddo@gmail.com)[aatifgeddo@gmail.com](aatifgeddo@gmail.com))
-
+* **📱 Telefon / Phone:** [+49 176 30699702](tel:+4917630699702)(oder '017630699702')
+* **📧 E-Mail:** [aatifgeddo@gmail.com](mailto:aatifgeddo@gmail.com)
 **RENASS TROCKENBAU**
 
 <body>
