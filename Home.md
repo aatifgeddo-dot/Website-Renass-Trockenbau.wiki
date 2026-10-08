@@ -77,7 +77,7 @@ Sie planen einen Umbau, eine Renovierung oder einen neuen Innenausbau?
 - Professioneller Innenausbau
 - Persönliche Beratung
 
-div align="center">
+<div align="center">
 <img src="https://github.com/" width="300" alt="RENASS Logo" />
 </div>
 
