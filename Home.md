@@ -1,4 +1,5 @@
 
+<img width="1254" height="1254" alt="IMG_0704" src="https://github.com/user-attachments/assets/fe0c7b62-ccd1-46fa-ae58-449c04c87c87" />
 
  <li><strong>Trockenbauwände:<strong> Schnelle und  flexible Raumaufteilung.</LI>
 </ul>
@@ -54,6 +55,5 @@ Sie planen einen Umbau, eine Renovierung oder einen neuen Innenausbau?
 - Individuelle Lösungen
 - Professioneller Innenausbau
 - Persönliche Beratung
-<img width="1254" height="1254" alt="IMG_0704" src="https://github.com/user-attachments/assets/f02d48ba-27f7-4ee0-9316-0fda5fc4b921" />
 
 
