@@ -1,4 +1,6 @@
 
+<img width="1254" height="1254" alt="IMG_0704" src="https://github.com/user-attachments/assets/78514329-3ead-4231-8142-8ae8d765ded3" />
+
 </div>
  <li><strong>Trockenbauwände:<strong> Schnelle und  flexible Raumaufteilung.</LI>
 </ul>
@@ -9,6 +11,7 @@
 * **📱 Telefon / Phone:** [+49 176 30699702](tel:+4917630699702) 
 * **📧 E-Mail:** [aatifgeddo@gmail.com](mailto:aatifgeddo@gmail.com)
 **RENASS TROCKENBAU**
+** **🌐Website:** [https://github:com/aatifgeddo-dot](https://github.com/aatifgeddo-dot)  
 
 <body>
 <!--StartFragment--><div class="h7" role="listitem" aria-expanded="true" jsaction="RUzSf:.CLIENT" tabindex="-1"><div class="Bk"><div class="G3 G2"><div><div id="avWBGd-3"><div style="" id="avWBGd-4"><div class="adn ads" data-message-id="#msg-a:r-6245381066400789859" data-legacy-message-id="1a11c0c8b7e8adf5"><div class="gs"><div class="gE iv gt">
@@ -75,8 +78,6 @@ Sie planen einen Umbau, eine Renovierung oder einen neuen Innenausbau?
 - Professioneller Innenausbau
 - Persönliche Beratung
 
-<div align="center">
-<img src="https://github.com/" width="300" alt="RENASS Logo" />
 </div>
 
 ---
