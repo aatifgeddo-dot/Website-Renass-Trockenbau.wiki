@@ -1,4 +1,4 @@
-div align="center">
+<div align="center">
 <img src="https://githubusercontent.com/" width="300" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);" alt="RENASS TROCKENBAU Logo">
 </div>
  <li><strong>Trockenbauwände:<strong> Schnelle und  flexible Raumaufteilung.</LI>
