@@ -76,5 +76,8 @@ Sie planen einen Umbau, eine Renovierung oder einen neuen Innenausbau?
 - Individuelle Lösungen
 - Professioneller Innenausbau
 - Persönliche Beratung
+## ⚖️ Rechtliches / Legal
+* **[Datenschutzerklärung (Datenschutz)](Datenschutz)** – Informationen zum Schutz Ihrer persönlichen Daten nach der DSGVO.
+
 
 
