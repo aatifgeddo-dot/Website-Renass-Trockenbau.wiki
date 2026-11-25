@@ -1,6 +1,7 @@
 
 <img width="1264" height="843" alt="IMG_0614" src="https://github.com/user-attachments/assets/4295a0f2-1890-433f-801f-5901ccb8b641" />
 
+
 </div>
  <li><strong>Trockenbauwände:<strong> Schnelle und  flexible Raumaufteilung.</LI>
 </ul>
